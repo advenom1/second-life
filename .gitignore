@@ -1,0 +1,8 @@
+# working files
+server.log
+runs/
+runs5/
+*.before-*.html
+*.before-*.mjs
+.DS_Store
+node_modules/
