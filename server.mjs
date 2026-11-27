@@ -484,5 +484,6 @@ const server = http.createServer(async (req, res) => {
 });
 
 await mkdir(WORKDIR, { recursive: true });
+saveCache(); // write back saved results re-checked with the current rules (used by build-static.mjs)
 if (!existsSync(CLAUDE)) console.warn(`Claude Code not found at ${CLAUDE} — set CLAUDE_BIN.`);
 server.listen(PORT, '127.0.0.1', () => console.log(`Second Life running at http://localhost:${PORT}`));

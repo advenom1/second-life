@@ -2106,7 +2106,8 @@
     "horizonNewPrice": 524.9,
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 416.18,
-    "pathNewTotal": 524.9
+    "pathNewTotal": 524.9,
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -2416,7 +2417,8 @@
     "horizonNewPrice": 599.9,
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 373.85,
-    "pathNewTotal": 599.9
+    "pathNewTotal": 599.9,
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -2725,7 +2727,8 @@
     "horizonNewPrice": 440,
     "nextPurchaseYear": 2032,
     "pathRepairTotal": 1393.56,
-    "pathNewTotal": 1424
+    "pathNewTotal": 1424,
+    "longRunClose": true
    },
    "successor": {
     "found": false,
@@ -3033,7 +3036,8 @@
     "horizonNewPrice": 449,
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 337.12,
-    "pathNewTotal": 449
+    "pathNewTotal": 449,
+    "longRunClose": false
    },
    "successor": {
     "found": false,
@@ -3357,7 +3361,8 @@
     "horizonNewPrice": 1119,
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 984.33,
-    "pathNewTotal": 1119
+    "pathNewTotal": 1119,
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -3667,7 +3672,8 @@
     "horizonNewPrice": 489.49,
     "nextPurchaseYear": 2028,
     "pathRepairTotal": 586.12,
-    "pathNewTotal": 489.49
+    "pathNewTotal": 489.49,
+    "longRunClose": false
    },
    "successor": {
     "found": false,
@@ -3992,7 +3998,8 @@
     "nextPurchaseYear": 2028,
     "pathRepairTotal": 669.42,
     "pathNewTotal": 481.56,
-    "longRunWinner": "new"
+    "longRunWinner": "new",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -4411,7 +4418,8 @@
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 363.85,
     "pathNewTotal": 599.9,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -4831,7 +4839,8 @@
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 337.12,
     "pathNewTotal": 449,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": false,
@@ -5257,7 +5266,8 @@
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 1014.33,
     "pathNewTotal": 1119,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -5673,7 +5683,8 @@
     "nextPurchaseYear": 2032,
     "pathRepairTotal": 835.99,
     "pathNewTotal": 860,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": true
    },
    "alternative": {
     "found": false,
@@ -5938,7 +5949,8 @@
     "nextPurchaseYear": 2031,
     "pathRepairTotal": 500,
     "pathNewTotal": 1100,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -6312,7 +6324,8 @@
     "nextPurchaseYear": 2030,
     "pathRepairTotal": 354.68,
     "pathNewTotal": 829.9,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -6768,7 +6781,8 @@
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 399.94,
     "pathNewTotal": 599.9,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -7225,7 +7239,8 @@
     "nextPurchaseYear": 2028,
     "pathRepairTotal": 606.29,
     "pathNewTotal": 538.98,
-    "longRunWinner": "new"
+    "longRunWinner": "new",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -7670,7 +7685,8 @@
     "nextPurchaseYear": 2030,
     "pathRepairTotal": 273.49,
     "pathNewTotal": 449,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": false,
@@ -8120,7 +8136,8 @@
     "nextPurchaseYear": 2029,
     "pathRepairTotal": 1009.9,
     "pathNewTotal": 1149,
-    "longRunWinner": "repair"
+    "longRunWinner": "repair",
+    "longRunClose": false
    },
    "successor": {
     "found": true,
@@ -8544,7 +8561,8 @@
     "nextPurchaseYear": 2032,
     "pathRepairTotal": 1609.56,
     "pathNewTotal": 1580,
-    "longRunWinner": "new"
+    "longRunWinner": "new",
+    "longRunClose": true
    },
    "successor": {
     "found": false,
@@ -8950,7 +8968,8 @@
     "nextPurchaseYear": 2027,
     "pathRepairTotal": null,
     "pathNewTotal": 49,
-    "longRunWinner": "new"
+    "longRunWinner": "new",
+    "longRunClose": false
    },
    "successor": {
     "found": false,
@@ -9081,6 +9100,428 @@
     "ES": "Spain"
    },
    "calls": 7
+  }
+ },
+ "f03eb5fa7f990581": {
+  "q": {
+   "device": "Siemens SN63EX04TE",
+   "fault": "leckt",
+   "age": "",
+   "country": "DE"
+  },
+  "data": {
+   "verdict": "REPAIR",
+   "headline": "Your dishwasher is nearly new, so fix the leak instead of buying another.",
+   "reasons": [
+    "Aquastop inlet hose costs about 40 euros delivered",
+    "Same dishwasher new costs about 433 euros",
+    "Model only on sale since 2024, likely still under warranty"
+   ],
+   "device": "Siemens iQ300 SN63EX04TE, fully integrated 60 cm built-in dishwasher (13 place settings, energy class B)",
+   "repair": {
+    "feasible": true,
+    "short": "New Aquastop inlet hose, swap it yourself",
+    "partName": "Bosch/Siemens Aquastop inlet hose 1.7 m for dishwashers (no. 00299756)",
+    "partPrice": 32.78,
+    "shipping": 6.8,
+    "labourEstimate": 0,
+    "totalCost": 39.58,
+    "difficulty": "easy",
+    "note": "Most leaks on Bosch/Siemens dishwashers come from the Aquastop inlet hose or its connection. Turn off the tap, unscrew the old hose at the tap and at the machine's back, and fit the new one. If water collects in the base tray instead (door seal, pump), a technician should look first.",
+    "merchant": "sos_zubehör via manomano.de",
+    "offerCount": 3,
+    "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/208847737_-siemens-zulaufschlauch-aquastopschlauch-schlauch-1-7m-fuer-geschirrspueler-nr-299756-bosch.html",
+    "imageUrl": "https://cdn.idealo.com/folder/Product/208847/7/208847737/s1_produktbild_mobil/bosch-siemens-zulaufschlauch-aquastopschlauch-schlauch-1-7m-fuer-geschirrspueler-nr-299756.jpg",
+    "otherParts": [
+     {
+      "name": "Siemens Zulaufschlauch Aquastop 00299756 (original, single offer)",
+      "price": 95.9,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201887178_-zulaufschlauch-aquastop-00299756-siemens.html"
+     },
+     {
+      "name": "Siemens Ersatzteil Wasserzulaufschlauch mit Aquastop",
+      "price": 47.48,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/209005564_-ersatzteil-wasserzulaufschlauch-mit-aquastop-bosch-constructa-novamatic-siemens.html"
+     }
+    ]
+   },
+   "replace": {
+    "name": "Siemens SN63EX04TE",
+    "short": "Same model, steady price around 433 euros",
+    "offerPrice": 439,
+    "idealoLowPrice": 432.89,
+    "productUrl": "https://www.idealo.de/preisvergleich/OffersOfProduct/204796686_-sn63ex04te-siemens.html",
+    "sameModel": true,
+    "merchant": "saturn.de",
+    "merchantRating": "3.64/5 (15509 ratings)",
+    "shipping": 0,
+    "offerCount": 35,
+    "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204796686_-sn63ex04te-siemens.html",
+    "imageUrl": "https://cdn.idealo.com/folder/Product/204796/6/204796686/s1_produktbild_mobil/siemens-sn63ex04te.jpg",
+    "userRating": 4.67,
+    "userReviewCount": 9,
+    "price": 432.89,
+    "hiddenMerchant": true
+   },
+   "alternative": {
+    "found": false
+   },
+   "review": {
+    "product": "Siemens SN63EX04TE",
+    "pros": [
+     "Clear power and water use",
+     "Quiet in operation",
+     "Smartphone control via Home Connect"
+    ],
+    "cons": [
+     "Capacity limited to 13 place settings"
+    ],
+    "tests": []
+   },
+   "priceTrend": {
+    "available": true,
+    "current": 432.89,
+    "min": 425.83,
+    "max": 444,
+    "avg": 433.48,
+    "changePercent": 0,
+    "lowestDate": "2026-11-26",
+    "short": "Flat, near its 30-day low",
+    "assessment": "The price has held at about 433 euros all month (low 425.83 on 26 Nov), so there is no urgency, and no reason to buy at all if the repair works.",
+    "history": [
+     {
+      "date": "2026-10-28",
+      "price": 432.89
+     },
+     {
+      "date": "2026-10-29",
+      "price": 428.91
+     },
+     {
+      "date": "2026-10-30",
+      "price": 428.91
+     },
+     {
+      "date": "2026-10-31",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-01",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-02",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-03",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-04",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-05",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-06",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-07",
+      "price": 444
+     },
+     {
+      "date": "2026-11-08",
+      "price": 444
+     },
+     {
+      "date": "2026-11-09",
+      "price": 444
+     },
+     {
+      "date": "2026-11-10",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-11",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-12",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-13",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-14",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-15",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-16",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-17",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-18",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-19",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-20",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-21",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-22",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-23",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-24",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-25",
+      "price": 432.89
+     },
+     {
+      "date": "2026-11-26",
+      "price": 425.83
+     },
+     {
+      "date": "2026-11-27",
+      "price": 432.89
+     }
+    ]
+   },
+   "futureProof": {
+    "short": "Repair is far cheaper over the long run",
+    "repairedYearsLeft": 8,
+    "newYearsExpected": 11,
+    "oldRunningCostPerYear": 34,
+    "newRunningCostPerYear": 34,
+    "supportNote": "The model launched in 2024, so the repaired machine has most of its life ahead and BSH supplies spare parts for at least 10 years after a model ends.",
+    "factors": [
+     {
+      "label": "Young machine",
+      "detail": "Listed since September 2024, so pump, motor and electronics have little wear."
+     },
+     {
+      "label": "Same efficiency",
+      "detail": "Buying the same model new brings no energy or water savings."
+     },
+     {
+      "label": "Spare parts",
+      "detail": "Aquastop hoses are common Bosch-Siemens parts, sold widely and cheaply."
+     },
+     {
+      "label": "App support",
+      "detail": "Home Connect is a convenience only; the machine works fully without it."
+     }
+    ],
+    "repairPerYear": 38.95,
+    "newPerYear": 73.35,
+    "bestNewPerYear": 73.35,
+    "bestNewName": "Siemens SN63EX04TE",
+    "bestNewIsAlt": false,
+    "horizonYears": 11,
+    "horizonNewName": "Siemens SN63EX04TE",
+    "horizonNewPrice": 432.89,
+    "nextPurchaseYear": 2034,
+    "pathRepairTotal": 531.64,
+    "pathNewTotal": 806.89,
+    "longRunWinner": "repair",
+    "longRunClose": false
+   },
+   "successor": {
+    "found": false,
+    "short": "No announced successor found",
+    "summary": "Siemens still sells the SN63EX04TE as a current iQ300 model. A search found no officially named or credibly rumoured successor; related variants such as the SN63EX10TE and SN63HX04TE exist, but nothing says they replace it.",
+    "sources": [
+     {
+      "title": "Siemens SN63EX04TE product page (AT)",
+      "url": "https://www.siemens-home.bsh-group.com/at/de/product/dishwashers/einbau-geschirrspueler/vollintegrierte-geschirrspueler/60-cm/SN63EX04TE"
+     },
+     {
+      "title": "SN63EX04TE spec sheet",
+      "url": "https://media3.bosch-home.com/Documents/specsheet/de-DE/SN63EX04TE.pdf"
+     }
+    ]
+   },
+   "caveats": [
+    "The model appeared in 2024: check your receipt, the 2-year statutory warranty may cover the leak for free.",
+    "Leak source is unconfirmed; if not the hose (door seal, pump), workshop repair often costs 120-200 euros.",
+    "Check the hose fits your exact serial number (FD) before ordering; the cheapest seller is a marketplace trader without ratings.",
+    "Running costs are estimated from the energy label, 280 cycles a year and typical German water prices."
+   ]
+  },
+  "steps": [
+   {
+    "src": "idealo",
+    "text": "Searching idealo for “Siemens SN63EX04TE”"
+   },
+   {
+    "src": "idealo",
+    "text": "Searching idealo for “Siemens Geschirrspüler Aquastop Schlauch”"
+   },
+   {
+    "src": "idealo",
+    "text": "Searching idealo for “Siemens iQ300 vollintegrierbar Geschirrspüler 60 cm”"
+   },
+   {
+    "src": "idealo",
+    "text": "Reading merchant offers, shipping and ratings"
+   },
+   {
+    "src": "idealo",
+    "text": "Pulling the 30-day price history"
+   },
+   {
+    "src": "idealo",
+    "text": "Reading merchant offers, shipping and ratings"
+   },
+   {
+    "src": "idealo",
+    "text": "Reading specs and test reports"
+   },
+   {
+    "src": "idealo",
+    "text": "Searching idealo for “Bosch Serie 4 vollintegrierbar Geschirrspüler 60 cm SMV4”"
+   },
+   {
+    "src": "web",
+    "text": "Scanning the news for “Siemens SN63EX04TE Nachfolger iQ300 Geschirrspüler 2026”"
+   },
+   {
+    "src": "verdict",
+    "text": "Weighing repair against replacement"
+   }
+  ],
+  "calls": 8,
+  "at": "2026-11-27T16:57:24.105Z",
+  "xborder": {
+   "home": "DE",
+   "items": [
+    {
+     "kind": "part",
+     "name": "Bosch/Siemens Aquastop inlet hose 1.7 m for dishwashers (no. 00299756)",
+     "homePrice": 32.78,
+     "rows": [
+      {
+       "country": "DE",
+       "found": true,
+       "name": "Bosch/Siemens Aquastop inlet hose 1.7 m for dishwashers (no. 00299756)",
+       "price": 32.78,
+       "home": true
+      },
+      {
+       "country": "AT",
+       "found": true,
+       "name": "Bosch Siemens Zulaufschlauch, Aquastopschlauch, Schlauch 1,7m für Geschirrspüler Nr.: 299756",
+       "price": 93.23,
+       "url": "https://www.idealo.at/preisvergleich/OffersOfProduct/208847737_-siemens-zulaufschlauch-aquastopschlauch-schlauch-1-7m-fuer-geschirrspueler-nr-299756-bosch.html"
+      },
+      {
+       "country": "FR",
+       "found": true,
+       "name": "Bosch 00299756",
+       "price": 30.97,
+       "url": "https://www.idealo.fr/prix/208847737/bosch-00299756.html"
+      },
+      {
+       "country": "IT",
+       "found": true,
+       "name": "Bosch Aquastop Lavastoviglie Tubo di Alimentazione 1700mm (00299756)",
+       "price": 34.8,
+       "url": "https://www.idealo.it/confronta-prezzi/215010277/bosch-aquastop-lavastoviglie-tubo-di-alimentazione-1700mm-00299756.html"
+      },
+      {
+       "country": "ES",
+       "found": true,
+       "name": "Bosch 00299756",
+       "price": 33.03,
+       "url": "https://www.idealo.es/precios/208847737/bosch-00299756.html"
+      }
+     ],
+     "best": "FR",
+     "saving": 1.81,
+     "worthIt": false
+    },
+    {
+     "kind": "device",
+     "name": "Siemens SN63EX04TE",
+     "homePrice": 432.89,
+     "rows": [
+      {
+       "country": "DE",
+       "found": true,
+       "name": "Siemens SN63EX04TE",
+       "price": 432.89,
+       "home": true
+      },
+      {
+       "country": "AT",
+       "found": true,
+       "name": "Siemens SN63EX04TE",
+       "price": 499,
+       "url": "https://www.idealo.at/preisvergleich/OffersOfProduct/204796686_-sn63ex04te-siemens.html"
+      },
+      {
+       "country": "FR",
+       "found": true,
+       "name": "Siemens SN63EX04TE",
+       "price": 781.62,
+       "url": "https://www.idealo.fr/prix/204796686/siemens-sn63ex04te.html"
+      },
+      {
+       "country": "IT",
+       "found": true,
+       "name": "Siemens SN63EX04TE",
+       "price": 662.99,
+       "url": "https://www.idealo.it/confronta-prezzi/204796686/siemens-sn63ex04te.html"
+      },
+      {
+       "country": "ES",
+       "found": true,
+       "name": "Siemens SN63EX04TE",
+       "price": 729.23,
+       "url": "https://www.idealo.es/precios/204796686/siemens-sn63ex04te.html"
+      }
+     ],
+     "best": "DE",
+     "saving": 0,
+     "worthIt": false
+    }
+   ],
+   "names": {
+    "DE": "Germany",
+    "AT": "Austria",
+    "FR": "France",
+    "IT": "Italy",
+    "ES": "Spain"
+   },
+   "calls": 12
   }
  }
 }
