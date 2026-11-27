@@ -289,6 +289,16 @@
   .pc li.c::before { content: "–"; background: #98a2b3; }
   .tests { display: grid; gap: 10px; }
   .t1 { background: #f8f9fc; border: 1px solid #eef0f5; border-radius: 12px; padding: 10px 14px; font-size: 14px; }
+
+  section.ask { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px 30px; box-shadow: var(--sh); position: relative; overflow: hidden; }
+  section.ask::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--accent); }
+  section.ask .k { font: 700 11.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  section.ask h2 { font-size: 24px; letter-spacing: -.02em; margin: 8px 0 6px; }
+  .ask-opts { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 14px; }
+  .ask-o { font: 600 14px var(--sans); border: 1px solid var(--line); background: #f8fafc; color: var(--idealo); border-radius: 999px; padding: 9px 16px; cursor: pointer; }
+  .ask-o:hover { border-color: var(--idealo); background: #fff; }
+  .ask-f { display: flex; gap: 8px; max-width: 520px; }
+  .ask-f input { flex: 1; }
 </style>
 <div class="top">
   <div class="topin">
@@ -633,16 +643,16 @@ function render(r, keep) {
           ? `<div class="tile win" style="border-color:var(--switch);background:#f5f0fb"><span class="flag" style="background:var(--switch)">our pick</span>${thumb(al.imageUrl, al.name)}<div class="l">Buy instead</div><div class="n" style="color:var(--switch)">${money(al.price)}</div><div class="d"><b>${esc(al.name)}</b></div>${grade(al.testGrade, al.testCount)}${safeUrl(al.url) ? `<a class="out" style="margin-top:8px;padding:6px 12px;font-size:13px" href="${esc(safeUrl(al.url))}" target="_blank" rel="noopener">See offers on idealo ↗</a>` : ""}<div class="d" style="margin-top:6px">Same model again: ${money(rl.price)}</div></div>`
           : `<div class="tile ${pick === "new" ? "win" : ""}">${pick === "new" ? `<span class="flag">our pick</span>` : ""}${thumb(rl.imageUrl, rl.name)}<div class="l">Buy new</div><div class="n" style="color:var(--replace)">${money(rl.price)}</div><div class="d">${esc(rl.short || rl.name || "")}</div>${grade(rl.testGrade, rl.testCount)}</div>`}
         <div class="tile"><span class="flag" style="background:var(--idealo)">long run</span><div class="l">Over the next ${H || "?"} years</div><div class="py">
-          ${canRepair ? `<div class="${long === "repair" ? "best" : ""}"><span><i style="background:var(--repair)"></i>Repair, new one ~${nextYr}</span><b style="color:var(--repair)">${money(fp.pathRepairTotal)}</b></div>` : ""}
-          <div class="${long === "new" ? "best" : ""}"><span><i style="background:${newColor}"></i>${newShort} now</span><b style="color:${newColor}">${money(fp.pathNewTotal)}</b></div>
-        </div><div class="d">Either way you buy a new one, repairing just delays it.</div></div>
+          ${canRepair ? `<div class="${long === "repair" && !fp.longRunClose ? "best" : ""}"><span><i style="background:var(--repair)"></i>Repair, new one ~${nextYr}</span><b style="color:var(--repair)">${money(fp.pathRepairTotal)}</b></div>` : ""}
+          <div class="${long === "new" && !fp.longRunClose ? "best" : ""}"><span><i style="background:${newColor}"></i>${newShort} now</span><b style="color:${newColor}">${money(fp.pathNewTotal)}</b></div>
+        </div><div class="d">${fp.longRunClose ? "About the same either way over " + H + " years, so the cheaper repair today wins." : "Either way you buy a new one, repairing just delays it."}</div></div>
       </div>
     </section>`;
   result.innerHTML = `
     <div class="tabs">
       ${acc("⭐", "Verdict", r.headline, esc(label), verdictHtml, true)}
       ${acc("💶", "What it costs", costShort, money(pickPrice), costBody)}
-      ${acc("⏳", "Will it last?", fp.short, long === "repair" ? "repair wins" : "new wins", lastBody)}
+      ${acc("⏳", "Will it last?", fp.short, fp.longRunClose ? "about even" : long === "repair" ? "repair wins" : "new wins", lastBody)}
       ${acc("🧭", "When & where", buyShort, buyValue, buyBody)}
     </div>
     <div id="panel"></div>
@@ -666,8 +676,19 @@ function render(r, keep) {
   if (!keep) window.scrollTo({ top: result.getBoundingClientRect().top + window.scrollY - 12, behavior: 'smooth' });
 }
 
+function askModel(d, q) {
+  steps.innerHTML = '';
+  result.innerHTML = '<section class="ask"><div class="k">One more thing</div><h2>' + esc(d.question) + '</h2>' +
+    '<p class="sub">Spare parts and prices depend on the exact model. It is usually on the type label (inside the door, on the back or under the battery) or in the settings.</p>' +
+    (d.options.length ? '<div class="ask-opts">' + d.options.map((o) => '<button type="button" class="ask-o">' + esc(o) + '</button>').join('') + '</div>' : '') +
+    '<form class="ask-f"><input id="askModelInput" name="m" placeholder="Or type your exact model" autocomplete="off" required><button class="go">Continue</button></form></section>';
+  const go2 = (m) => { f.device.value = m; run(false, true); };
+  result.querySelectorAll('.ask-o').forEach((b) => (b.onclick = () => go2(b.textContent)));
+  result.querySelector('.ask-f').onsubmit = (e) => { e.preventDefault(); const v = e.target.m.value.trim(); if (v) go2(v); };
+}
+
 let RUN_ID = 0;
-async function run(fresh = false) {
+async function run(fresh = false, modelOk = false) {
   const me = ++RUN_ID;
   const q = Object.fromEntries(new FormData(f));
   CUR = q.country === 'GB' ? '£' : '€';
@@ -676,7 +697,7 @@ async function run(fresh = false) {
   go.disabled = true; go.textContent = 'Working…';
   addStep({ src: 'engine', text: `Understanding “${q.device}” — ${q.fault}` });
   try {
-    const res = await fetch('/api/analyze', { method: 'POST', headers: { 'content-type': 'application/json', ...(fresh ? { 'x-fresh': '1' } : {}) }, body: JSON.stringify(q) });
+    const res = await fetch('/api/analyze', { method: 'POST', headers: { 'content-type': 'application/json', ...(fresh ? { 'x-fresh': '1' } : {}), ...(modelOk ? { 'x-model-ok': '1' } : {}) }, body: JSON.stringify(q) });
     if (!res.ok) throw new Error((await res.json()).error || 'Request failed');
     const reader = res.body.getReader(), dec = new TextDecoder();
     let buf = '', got = false;
@@ -693,6 +714,7 @@ async function run(fresh = false) {
         const d = JSON.parse(data);
         if (ev === 'step') addStep(d);
         else if (ev === 'result') { got = true; steps.querySelectorAll('.dot').forEach((x) => x.remove()); render(d); go.disabled = false; go.textContent = 'Get verdict'; }
+        else if (ev === 'needsModel') { got = true; askModel(d, q); }
         else if (ev === 'xstep') { XSTEPS.push(d); if (LAST) render(LAST, true); }
         else if (ev === 'xborder') { XB = d; if (LAST) render(LAST, true); }
         else if (ev === 'error') throw new Error(d.message);
