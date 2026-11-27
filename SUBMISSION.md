@@ -3,6 +3,7 @@
 **Track:** Agentic Commerce · **Challenge:** idealo, Most Creative Use of the idealo MCP
 
 **Try it:** https://claude.ai/artifact/4ggc9xrXqmRDAcMSTeMcDs (five example devices with saved idealo results; the live version runs on our demo laptop)
+**Code:** https://github.com/advenom1/second-life
 
 ## The problem
 
