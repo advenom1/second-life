@@ -35,8 +35,3 @@ To rebuild the standalone demo after new saved results:
 node build-static.mjs
 ```
 
-## Limits
-
-- Fitting costs and years of use are estimates and are marked as such.
-- Shipping for orders from abroad isn't included.
-- A fresh analysis takes about 40–60 seconds and roughly 20–25 idealo calls (the trial tier allows 500 per day).
